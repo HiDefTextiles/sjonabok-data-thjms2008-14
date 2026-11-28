@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-thjms2008-14",
+  "source_url": "https://sarpur.is/is/collection/item/339052/",
+  "assembled_on": "2026-11-28",
+  "object": {
+    "title": "Munsturbók",
+    "museum": "Þjóðminjasafn Íslands",
+    "museum_no": "B: 2008-14",
+    "dates": "1780 - 1800",
+    "year_from": "1780",
+    "year_to": "1800",
+    "people_on_record": "Katrín Þorvaldsdóttir (1765 - 26.1.1820) Hlutinn gerði / Gefandi: Úr fórum safnsins",
+    "material": "Pappír",
+    "dimensions": "17 x 12 x 0.7 cm",
+    "keywords": "Munsturbók",
+    "n_images": "2",
+    "record_id": "339052"
+  },
+  "overview": {
+    "catalogue_note": null
+  },
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "references": [],
+  "linked_records": [
+    {
+      "url": "https://github.com/HiDefTextiles/Sjonabok/blob/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720/sarpur/records.csv",
+      "role": "Source record snapshot in Sjónabók",
+      "record_id": "339052",
+      "retrieved_on": "2026-11-25"
+    },
+    {
+      "url": "https://github.com/HiDefTextiles/Sjonabok/blob/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720/gallery/map/manuscripts.csv",
+      "role": "Sjónabók manuscript catalogue"
+    }
+  ],
+  "access_notes": [],
+  "manuscript_catalogue": {
+    "map_no": "5",
+    "id": "Þjms. 2008-14",
+    "who": "Katrín Þorvaldsdóttir",
+    "when_label": "c. 1780–1800",
+    "when_start": "1780",
+    "when_end": "1800",
+    "date_on_record": "FALSE",
+    "where": "Fjarðarhorn",
+    "place_type": "made here",
+    "country": "Iceland",
+    "repository": "Þjóðminjasafn Íslands",
+    "confidence": "high",
+    "source": "Þjóðminjasafn Íslands/Sarpur, Fjarðarhornsbók accession information"
+  },
+  "dataset_catalogue": {
+    "code": "Þjms. 2008-14",
+    "title": "Sjónabók · Þjms. 2008-14",
+    "author": "",
+    "place": "Fjarðarhorn",
+    "year": "c. 1780–1800",
+    "holder": "Þjóðminjasafn Íslands",
+    "accession": "Þjms. 2008-14",
+    "rights": "Public-domain manuscript patterns",
+    "record_url": "https://sarpur.is/is/collection/item/339052/",
+    "status": "Digitised grids from the Sjónabók project"
+  },
+  "section_status": {
+    "provenance": "not_available_in_consulted_records",
+    "exhibition_history": "not_available_in_consulted_records",
+    "catalogue_raisonne": "not_available_in_consulted_records",
+    "references": "not_available_in_consulted_records"
+  }
+}
