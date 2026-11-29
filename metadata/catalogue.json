@@ -23,7 +23,15 @@
   "provenance": [],
   "exhibition_history": [],
   "catalogue_raisonne": [],
-  "references": [],
+  "references": [
+    {
+      "title": "Íslensk sjónabók",
+      "url": "https://archive.org/details/islensksjonabok0000unse",
+      "year": 2009,
+      "role": "modern chart edition and upstream transcription source",
+      "scope": "Modern edition of this manuscript’s historical charts. Its accompanying EPS figures are the immediate source of the upstream TXT grids. See books/charts.csv for existing plate and upstream grid identifiers."
+    }
+  ],
   "linked_records": [
     {
       "url": "https://github.com/HiDefTextiles/Sjonabok/blob/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720/sarpur/records.csv",
